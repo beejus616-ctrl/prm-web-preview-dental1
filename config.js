@@ -7,7 +7,10 @@ window.CONFIG={
  correo:"contacto@ejemplo.com",
  direccion:"Calle de Ejemplo 123, Col. Demostración, C.P. 00000",
  horarios:["Lunes a viernes: 9:00 a 19:00","Sábado: 9:00 a 14:00","Domingo: cerrado"],
- fotos:{hero:"",nosotros:""}, // rutas, ej. "img/hero.webp"
+fotos:{
+  hero:"img/Gemini_Generated_Image_fd34f7dcaeb16a7d.jpeg",
+  nosotros:"img/Gemini_Generated_Image_6a4374d8c9c4b43b.jpeg"
+},
  servicios:[
   ["Limpieza dental","Higiene profesional y orientación para tu cuidado diario."],
   ["Ortodoncia","Valoración de la alineación dental y de la mordida."],
