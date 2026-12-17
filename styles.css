@@ -38,3 +38,69 @@ dialog{border:1px solid var(--dorado);max-width:24rem;padding:1.5rem}
 .split{grid-template-columns:1fr}.hero{min-height:0}.rows li{grid-template-columns:1fr;gap:.6rem;justify-items:start}.diff{grid-template-columns:1fr 1fr}.team{grid-template-columns:1fr;max-width:22rem}}
 @media(max-width:480px){.diff{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* EQUIPO ÁUREA - DISEÑO PREMIUM */
+
+.team-section {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 7vw;
+  padding-top: 7rem;
+  padding-bottom: 7rem;
+}
+
+.team-content {
+  max-width: 32rem;
+}
+
+.team-content .eyebrow {
+  display: block;
+  color: var(--dorado);
+  letter-spacing: 0.22em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.team-content h2 {
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  margin-bottom: 1.5rem;
+}
+
+.team-content p {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  margin-bottom: 2rem;
+}
+
+.team-feature {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 48% 48% 2px 2px;
+  outline: 1px solid var(--dorado);
+  outline-offset: 12px;
+  aspect-ratio: 5 / 4;
+}
+
+.team-feature img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .team-section {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .team-content {
+    max-width: 100%;
+  }
+
+  .team-feature {
+    max-width: 35rem;
+    justify-self: center;
+  }
+}
