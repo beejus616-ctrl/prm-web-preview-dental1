@@ -1,0 +1,47 @@
+<!doctype html><html lang="es-MX"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Áurea Clínica Dental | Sitio demostrativo</title>
+<meta name="description" content="Demostración de sitio web para clínica dental: tratamientos, equipo, preguntas frecuentes y solicitud de cita.">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#172D42">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Áurea Clínica Dental (demostración)"><meta property="og:description" content="Sitio demostrativo creado por PRM Studio."><meta property="og:image" content="og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header><a class="logo" href="#inicio" data-t="logo">ÁUREA</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav id="nav" aria-label="Principal"><a href="#inicio">Inicio</a><a href="#tratamientos">Tratamientos</a><a href="#nosotros">Nosotros</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a><a class="btn" href="#cita">Solicitar una cita</a></nav></header>
+<main id="main">
+<section class="hero split" id="inicio"><div><h1>Una sonrisa saludable transforma más que tu sonrisa.</h1>
+<p>Atención dental integral con un enfoque personalizado, tecnología y cuidado en cada detalle.</p>
+<a class="btn" href="#cita">Solicitar una cita</a> <a class="btn line" href="#tratamientos">Conocer tratamientos</a></div>
+<div class="photo arch" data-foto="hero" data-alt="Atención en consultorio dental">Fotografía principal pendiente</div></section>
+<section id="tratamientos"><h2>Tratamientos</h2><p>Cada plan comienza con una valoración profesional.</p><ul id="services" class="rows"></ul></section>
+<section id="nosotros" class="split beige"><div class="photo arch" data-foto="nosotros" data-alt="Interior de la clínica">Fotografía de la clínica pendiente</div>
+<div><h2>Tu salud dental merece atención excepcional.</h2><p>Proponemos una consulta sin prisas: escuchar primero, revisar con cuidado y explicar las opciones en palabras claras para que decidas con información.</p><p><small>Texto demostrativo.</small></p><a class="btn" href="#cita">Agendar una valoración</a></div></section>
+<section class="dark"><h2>Cómo queremos atenderte</h2><dl class="diff">
+<div><dt>Atención personalizada</dt><dd>Partimos de tus necesidades y dudas.</dd></div>
+<div><dt>Instalaciones modernas</dt><dd>Espacios pensados para tu comodidad.</dd></div>
+<div><dt>Comunicación clara</dt><dd>Opciones y pasos explicados sin tecnicismos.</dd></div>
+<div><dt>Planes individualizados</dt><dd>Cada tratamiento se plantea según tu valoración.</dd></div></dl></section>
+<section id="equipo"><h2>Equipo</h2><p><strong>Perfiles ficticios.</strong> Deben sustituirse por el personal real de la clínica.</p><ul id="team" class="team"></ul></section>
+<section id="cita" class="split beige"><div><h2>Solicita una cita</h2><p>Esta solicitud no es una cita confirmada.</p><p><small>Privacidad: en esta demostración tus datos no se envían ni se guardan. No incluyas información médica.</small></p></div>
+<div><form id="form" novalidate>
+<label>Nombre<input name="nombre" autocomplete="name" required></label>
+<label>Teléfono<input name="telefono" type="tel" autocomplete="tel" required></label>
+<label>Tratamiento de interés<select name="tratamiento" required><option value="">Elige una opción</option></select></label>
+<label>Fecha preferida<input name="fecha" type="date" required></label>
+<label>Comentarios (opcional)<textarea name="comentarios" rows="3" maxlength="300"></textarea></label>
+<button class="btn">Generar solicitud</button></form>
+<div id="done" tabindex="-1" hidden><h3>Solicitud de demostración generada</h3><p id="summary"></p><p>No se envió ni se guardó. No es una cita confirmada.</p><button class="btn line" id="again">Hacer otra solicitud</button></div></div></section>
+<section id="contacto" class="split"><div><h2>Ubicación y contacto</h2><p><strong>Datos demostrativos.</strong></p><address><p data-t="direccion"></p><p id="hours"></p><p data-t="correo"></p><p id="phone"></p></address><a class="btn line" href="#cita">Solicitar una cita</a></div>
+<div class="map" role="img" aria-label="Mapa ilustrativo, no representa una ubicación real"><b></b><span>Mapa de ejemplo</span></div></section>
+<section id="preguntas"><h2>Preguntas frecuentes</h2><div id="faq"></div></section>
+</main>
+<footer><p class="logo" data-t="logo">ÁUREA</p><nav aria-label="Pie"><a href="#inicio">Inicio</a><a href="#tratamientos">Tratamientos</a><a href="#nosotros">Nosotros</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a></nav>
+<p data-t="correo"></p><p>Instagram (ejemplo), Facebook (ejemplo)</p><p>Sitio de demostración de PRM Studio. <span data-t="nombre"></span> es un negocio ficticio.</p></footer>
+<button id="wa" aria-label="Contactar por WhatsApp">WhatsApp</button>
+<dialog id="wadlg"><p><strong>Número de WhatsApp pendiente de sustitución.</strong></p><p>En el sitio final, este botón abrirá el chat de la clínica.</p><form method="dialog"><button class="btn">Cerrar</button></form></dialog>
+<script src="config.js"></script><script src="app.js"></script></body></html>
